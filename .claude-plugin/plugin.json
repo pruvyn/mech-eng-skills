@@ -1,0 +1,14 @@
+{
+  "name": "mech-eng-skills",
+  "displayName": "Skills for Mechanical Engineers",
+  "version": "0.1.0",
+  "description": "Claude skills for the paperwork of building machines: checking material certificates against the purchase order, and more to come.",
+  "author": {
+    "name": "Pruvyn",
+    "url": "https://pruvyn.io"
+  },
+  "homepage": "https://github.com/pruvyn/mech-eng-skills",
+  "repository": "https://github.com/pruvyn/mech-eng-skills",
+  "license": "MIT",
+  "keywords": ["mechanical-engineering", "quality", "inspection", "material-certificate", "en-10204"]
+}

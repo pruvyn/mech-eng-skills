@@ -1,66 +1,118 @@
-# Skills for mechanical engineering
+<p>
+  <a href="https://pruvyn.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+      <img alt="Skills for mechanical engineers, by Pruvyn" src="assets/banner-light.png" width="900">
+    </picture>
+  </a>
+</p>
 
-[Claude skills](https://code.claude.com/docs/en/skills) for the paperwork of building machines: quality, inspection and documentation tasks that cost hours in every project and are mostly comparison work.
+# Skills for Mechanical Engineers
 
-| Skill | What it does |
-|---|---|
-| [`material-cert-check`](skills/material-cert-check/) | Checks a material certificate (EN 10204 3.1, mill test certificate) against the purchase order and material data sheet, and lists every deviation with the place the requirement comes from |
+Claude skills for the paperwork of building machines. Written by a quality manager, not a programmer.
 
-## material-cert-check
+Every machinery project drowns in documents that have to be checked against other documents: certificates against purchase orders, inspection plans against specifications, supplier documentation against what was ordered. The work is slow, it needs an expert, and the one deviation that matters is easy to read over on page 40.
 
-You order forged bars with a material data sheet attached. The certificate arrives with the delivery. Someone has to go through it line by line: every element against its limit, the right test temperature, the right acceptance class, the right order number. This skill does that comparison and shows its work.
+These skills do that comparison work with Claude and show every step, so you can check the result instead of redoing it. They are free, open and small enough to adapt to your company's way of working.
 
-What it checks:
+## Installation
 
-- **Chemical analysis** element by element, heat and product analysis.
-- **Mechanical tests** including the test conditions: an impact test at the wrong temperature is a deviation even if the energy passes.
-- **Heat treatment, non-destructive testing, dimensions, marking** against the clauses of the order.
-- **The certificate itself:** type, order number, heat number, declaration, inspection representative.
+You need [Claude Code](https://code.claude.com/docs/en/overview) and [Python](https://www.python.org/downloads/) 3.10 or newer.
 
-What you get:
+### Claude Code: one command
 
-| File | What it is |
-|---|---|
-| `report.xlsx` | Every requirement with its source, what the certificate shows, the page, and the status |
-| `report.md` | The same as text, findings first |
-| `result.json` | For other software |
+In a Claude Code session, type:
 
-Five statuses: `DEVIATION`, `NOT STATED` (required, but not in the certificate), `UNCLEAR` (could not be read or decided), `NOT VERIFIED` (rests on a standard that was not supplied), `OK`.
+```text
+/plugin install mech-eng-skills --marketplace pruvyn/mech-eng-skills
+```
 
-How it stays honest:
+The skills load by themselves when a task fits. To update later: `/plugin marketplace update pruvyn`.
 
-- A limit counts only if it is written in a document you supplied. The skill does not fill in limits from memory without marking them.
-- Numbers are compared by a script, exactly as printed, not by the language model.
-- The report never says "accepted". It says what was compared and what was found. The decision is yours.
-
-### Try it
-
-[`examples/material-cert-check/`](examples/material-cert-check/) holds a fictitious order with material data sheet and two certificates: one with six deviations (also as a poor scan), one clean with values exactly on the limits. `expected-findings.md` lists what a correct check reports.
-
-## Install
-
-No programming is needed. You need [Claude Code](https://code.claude.com/docs/en/overview) (the desktop app or the terminal version) and [Python](https://www.python.org/downloads/) 3.10 or newer.
+<details>
+<summary><strong>Without the plugin system</strong> (copy the folder)</summary>
 
 1. Click the green **Code** button on this page, then **Download ZIP**, and unzip it.
-2. Copy the folder of the skill you want from `skills/` into your personal Claude skills folder:
+2. Copy the folder of the skill you want from `skills/` into your personal skills folder:
 
 | System | Skills folder |
 |---|---|
 | Windows | `C:\Users\<your user name>\.claude\skills\` |
 | macOS | `/Users/<your user name>/.claude/skills/` |
 
-3. Put your documents in a new folder, open that folder in Claude Code and ask, for example:
+3. Restart Claude Code.
+
+</details>
+
+<details>
+<summary><strong>Other agents</strong> (Cursor, Codex, Copilot and others)</summary>
+
+```bash
+npx skills@latest add pruvyn/mech-eng-skills
+```
+
+</details>
+
+Then put your documents in a folder, open that folder in Claude Code and say what you need:
 
 > Check certificate.pdf against the purchase order.
 
-The skill loads by itself. The first time, Claude installs the Python packages it needs and asks your permission before running commands.
+The first time, Claude sets up the Python packages it needs and asks before it runs anything.
+
+## The skills
+
+### material-cert-check
+
+Checks a material certificate (EN 10204 3.1 or 3.2, mill test certificate) against the purchase order and the material data sheet that came with it.
+
+<p>
+  <img alt="A certificate with six findings marked, next to the report that lists them" src="assets/material-cert-check.png" width="900">
+</p>
+
+You order forged bars with a material data sheet attached. The certificate arrives with the delivery, and someone has to go through it line by line. The skill does that:
+
+- **Chemical analysis** element by element, heat and product analysis.
+- **Mechanical tests** including the test conditions. An impact test at the wrong temperature is a deviation, even if the energy passes.
+- **Heat treatment, NDT, dimensions, marking** against the clauses of the order.
+- **The certificate itself:** type, order number, heat number, declaration, inspection representative.
+
+You get `report.xlsx` with every requirement, its source, what the certificate shows, the page and a status: `DEVIATION`, `NOT STATED`, `UNCLEAR`, `NOT VERIFIED` or `OK`. The same as text in `report.md`.
+
+Try it on the [fictitious sample documents](examples/material-cert-check/): an order with data sheet, a certificate with six planted findings (also as a poor scan) and a clean one with values exactly on the limits.
+
+### Coming next
+
+| Skill | What it will do |
+|---|---|
+| **Inspection test plan from the specification** | Read a project specification of hundreds of pages, collect every inspection and test requirement with its clause, and draft the ITP, or list what an existing ITP misses |
+| **Deviation list for the bid** | Compare a customer specification with your own standard and list every point where you deviate, for the offer |
+| **WPS and PQR check** | Check welding procedure specifications against their qualification records and the code |
+
+Have a document check that costs you hours every week? [Open an issue](https://github.com/pruvyn/mech-eng-skills/issues) and describe it.
+
+## How these skills stay honest
+
+An AI that reads a certificate will happily tell you it looks fine. That is the failure these skills are built against.
+
+- **No invented limits.** A requirement counts only if it is written in a document you supplied. If the order only names a standard, the report says so and marks the line `NOT VERIFIED` instead of filling in a value from memory.
+- **Numbers are compared by a script,** exactly as printed. The language model reads the documents and decides what belongs together. It does not do the arithmetic.
+- **Every finding has a source.** The clause of the order or data sheet it comes from, and the page of the certificate it was found on.
+- **Unreadable stays unreadable.** A value that cannot be read with certainty is reported as `UNCLEAR`, not guessed.
+- **No release.** The report says what was compared and what was found. Whether the material is accepted is your decision.
 
 ## Limits
 
-- The check covers the requirements in the documents you supply. What is written nowhere is not checked.
-- Standards are not included. If your order only names a standard, add the relevant pages or the limits.
-- Tested with certificates in English with decimal point and decimal comma. Tell me what breaks.
+- The check covers the documents you supply. What is written nowhere is not checked.
+- Standards are not included, because their content is copyrighted. If your order only names a standard, add the relevant pages or the limits.
+- Tested with English certificates, with decimal point and decimal comma. Tell me what breaks.
+
+## About
+
+Built by Andreas Gawlowski: 15 years of quality management in turbomachinery, from the specification to the final inspection.
+
+These skills come from [**Pruvyn**](https://pruvyn.io), inspection software for machinery and plant engineering. Pruvyn runs test plans, technical inspections, deviations and the complete manufacturing record book in one workflow, instead of spreading them across Excel, inboxes and phone calls. Customers, suppliers and third-party inspectors work along by link. Developed in Switzerland. [Request a demo](https://pruvyn.io).
 
 ## License
 
-MIT. The sample documents are fictitious: companies, numbers and values are invented.
+[MIT](LICENSE). Use it, change it, build on it. The sample documents are fictitious: companies, numbers and values are invented.
