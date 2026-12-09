@@ -109,7 +109,7 @@ An AI that reads a certificate will happily tell you it looks fine. That is the 
 
 ## About
 
-Built by Andreas Gawlowski: 15 years of quality management in turbomachinery, from the specification to the final inspection.
+Built by [Andreas Gawlowski](https://www.linkedin.com/in/gawlowski/): 15 years of quality management in turbomachinery, from the specification to the final inspection.
 
 These skills come from [**Pruvyn**](https://pruvyn.io), inspection software for machinery and plant engineering. Pruvyn runs test plans, technical inspections, deviations and the complete manufacturing record book in one workflow, instead of spreading them across Excel, inboxes and phone calls. Customers, suppliers and third-party inspectors work along by link. Developed in Switzerland. [Request a demo](https://pruvyn.io).
 
