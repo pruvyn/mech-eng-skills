@@ -10,6 +10,8 @@
 
 # Skills for Mechanical Engineers
 
+**By [Pruvyn](https://pruvyn.io)**, inspection software for machinery and plant engineering · [pruvyn.io](https://pruvyn.io)
+
 Claude skills for the paperwork of building machines. Written by a quality manager, not a programmer.
 
 Every machinery project drowns in documents that have to be checked against other documents: certificates against purchase orders, inspection plans against specifications, supplier documentation against what was ordered. The work is slow, it needs an expert, and the one deviation that matters is easy to read over on page 40.
