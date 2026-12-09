@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+cert_work/
+.DS_Store
+.venv
+__pycache__/
+.DS_Store
