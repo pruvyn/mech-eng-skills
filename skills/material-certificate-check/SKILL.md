@@ -1,5 +1,5 @@
 ---
-name: material-cert-check
+name: material-certificate-check
 description: Checks a material certificate (inspection certificate EN 10204 3.1 or 3.2, mill test certificate, MTC, MTR, Werkstoffzeugnis, Abnahmeprüfzeugnis) against the purchase order, material data sheet or specification. Compares chemical analysis, mechanical tests, heat treatment, non-destructive testing and the formal content of the certificate with what was ordered, and writes a report of deviations with the source of every requirement. Use when the user asks to check, review, verify or compare a material certificate, mill certificate or 3.1 certificate, or asks whether a certificate meets an order or a specification.
 ---
 

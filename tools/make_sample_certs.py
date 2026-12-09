@@ -1,8 +1,8 @@
-"""Builds the fictitious sample set for material-cert-check.
+"""Builds the fictitious sample set for material-certificate-check.
 
     python tools/make_sample_certs.py
 
-Writes into examples/material-cert-check/:
+Writes into examples/material-certificate-check/:
     purchase-order.pdf            order text plus material data sheet MDS-114
     certificate-A.pdf             inspection certificate with six planted deviations
     certificate-A-scanned.pdf     the same as a poor scan
@@ -23,7 +23,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-OUT = Path(__file__).resolve().parent.parent / "examples" / "material-cert-check"
+OUT = Path(__file__).resolve().parent.parent / "examples" / "material-certificate-check"
 
 N = ParagraphStyle("n", fontName="Helvetica", fontSize=9, leading=12.5)
 S = ParagraphStyle("s", fontName="Helvetica", fontSize=7.5, leading=10)

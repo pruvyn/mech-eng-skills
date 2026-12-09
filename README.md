@@ -62,12 +62,12 @@ The first time, Claude sets up the Python packages it needs and asks before it r
 
 ## The skills
 
-### material-cert-check
+### material-certificate-check
 
 Checks a material certificate (EN 10204 3.1 or 3.2, mill test certificate) against the purchase order and the material data sheet that came with it.
 
 <p>
-  <img alt="A certificate with six findings marked, next to the report that lists them" src="assets/material-cert-check.png" width="900">
+  <img alt="A certificate with six findings marked, next to the report that lists them" src="assets/material-certificate-check.png" width="900">
 </p>
 
 You order forged bars with a material data sheet attached. The certificate arrives with the delivery, and someone has to go through it line by line. The skill does that:
@@ -79,7 +79,7 @@ You order forged bars with a material data sheet attached. The certificate arriv
 
 You get `report.xlsx` with every requirement, its source, what the certificate shows, the page and a status: `DEVIATION`, `NOT STATED`, `UNCLEAR`, `NOT VERIFIED` or `OK`. The same as text in `report.md`.
 
-Try it on the [fictitious sample documents](examples/material-cert-check/): an order with data sheet, a certificate with six planted findings (also as a poor scan) and a clean one with values exactly on the limits.
+Try it on the [fictitious sample documents](examples/material-certificate-check/): an order with data sheet, a certificate with six planted findings (also as a poor scan) and a clean one with values exactly on the limits.
 
 ### Coming next
 

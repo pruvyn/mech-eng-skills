@@ -1,4 +1,4 @@
-# Sample documents for material-cert-check
+# Sample documents for material-certificate-check
 
 All companies, numbers and values are invented.
 
