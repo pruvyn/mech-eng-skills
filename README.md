@@ -12,7 +12,7 @@
 
 **By [Pruvyn](https://pruvyn.io)**, inspection software for machinery and plant engineering · [pruvyn.io](https://pruvyn.io)
 
-Claude skills for the paperwork of building machines. Written by a quality manager, not a programmer.
+Claude skills for the paperwork of building machines. Written by a quality manager with 15 years in turbomachinery.
 
 Every machinery project drowns in documents that have to be checked against other documents: certificates against purchase orders, inspection plans against specifications, supplier documentation against what was ordered. The work is slow, it needs an expert, and the one deviation that matters is easy to read over on page 40.
 
@@ -111,7 +111,7 @@ An AI that reads a certificate will happily tell you it looks fine. That is the 
 
 ## About
 
-Built by [Andreas Gawlowski](https://www.linkedin.com/in/gawlowski/): 15 years of quality management in turbomachinery, from the specification to the final inspection.
+Built by [Andreas Gawlowski](https://www.linkedin.com/in/gawlowski/): 15 years of quality management in turbomachinery, from the specification to the final inspection. Today he builds AI solutions and software for mechanical engineering companies. If your company has a process that eats time or still runs on Excel and email, [get in touch on LinkedIn](https://www.linkedin.com/in/gawlowski/).
 
 These skills come from [**Pruvyn**](https://pruvyn.io), inspection software for machinery and plant engineering. Pruvyn runs test plans, technical inspections, deviations and the complete manufacturing record book in one workflow, instead of spreading them across Excel, inboxes and phone calls. Customers, suppliers and third-party inspectors work along by link. Developed in Switzerland. [Request a demo](https://pruvyn.io).
 
