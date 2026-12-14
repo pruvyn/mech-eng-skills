@@ -1,0 +1,95 @@
+{
+ "kind": "pattern",
+ "view": "matrix",
+ "title": "NCR pattern by supplier",
+ "summary": "4 NCRs. Recurring: Example Castings Ltd: 3 of 4 NCRs.",
+ "roots": [
+  "supplier:EXAMPLECASTINGS"
+ ],
+ "statuses": {
+  "ncr:NCR027": "hit",
+  "part:CS23019": "warn",
+  "machine:C2398": "info",
+  "ncr:NCR029": "hit",
+  "part:DI24021": "warn",
+  "machine:C2401": "info",
+  "ncr:NCR031": "hit",
+  "part:CS24004": "warn",
+  "supplier:EXAMPLECASTINGS": "root",
+  "ncr:NCR030": "ok",
+  "supplier:EXAMPLEFORGE": "info"
+ },
+ "rows": [
+  {
+   "status": "hit",
+   "pill": "RECURRING",
+   "item": "Example Castings Ltd",
+   "detail": "3 of 4 NCRs: NCR-027 (porosity), NCR-029 (porosity), NCR-031 (porosity). Machines: C-2398, C-2401; heats: H-5120, H-5188, H-7004",
+   "source": "ncr-log_24-117.xlsx rows 2, 3, 5",
+   "node": "supplier:EXAMPLECASTINGS"
+  },
+  {
+   "status": "ok",
+   "pill": "SINGLE",
+   "item": "Example Forge AG",
+   "detail": "1 of 4 NCRs: NCR-030 (surface indication). Machines: C-2401; heats: H-4890",
+   "source": "ncr-log_24-117.xlsx row 4",
+   "node": "supplier:EXAMPLEFORGE"
+  },
+  {
+   "status": "ok",
+   "pill": "NO NCR",
+   "item": "Example Steel Mills",
+   "detail": "No NCR in the records",
+   "source": "",
+   "node": "supplier:EXAMPLESTEELMILLS"
+  }
+ ],
+ "data": {
+  "by": "supplier",
+  "rows": [
+   {
+    "key": "supplier:EXAMPLECASTINGS",
+    "label": "Example Castings Ltd"
+   },
+   {
+    "key": "supplier:EXAMPLEFORGE",
+    "label": "Example Forge AG"
+   }
+  ],
+  "cols": [
+   "porosity",
+   "surface indication"
+  ],
+  "cells": [
+   {
+    "row": "supplier:EXAMPLECASTINGS",
+    "col": "porosity",
+    "count": 3,
+    "ncrs": [
+     "ncr:NCR027",
+     "ncr:NCR029",
+     "ncr:NCR031"
+    ]
+   },
+   {
+    "row": "supplier:EXAMPLEFORGE",
+    "col": "surface indication",
+    "count": 1,
+    "ncrs": [
+     "ncr:NCR030"
+    ]
+   }
+  ],
+  "highlight": {
+   "row": "supplier:EXAMPLECASTINGS",
+   "col": "porosity"
+  }
+ },
+ "command": "$ python graph_query.py pattern ncr --by supplier",
+ "question": "Do NCRs repeat at one supplier?",
+ "answer": "Three of the four NCRs are porosity on castings from Example Castings Ltd (NCR-027, NCR-029, NCR-031), across both machines and three different heats; NCR-031 is still open. The fourth, NCR-030, is a surface indication at Example Forge AG. The recurrence across heats points at the supplier's process rather than one melt; whether to escalate is for the quality manager.",
+ "name": "ncr-pattern",
+ "seq": 7,
+ "tab": "NCR pattern"
+}

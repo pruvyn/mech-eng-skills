@@ -1,0 +1,54 @@
+{
+ "document": {
+  "id": "L02-WELDERS",
+  "type": "welder_qualifications",
+  "file": "qualifications.xlsx",
+  "sheet": "Welders",
+  "title": "qualifications.xlsx, Welders",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "welder",
+   "id": "W-07",
+   "row": 2,
+   "attrs": {
+    "name": "T. Lindqvist",
+    "standard": "ISO 9606-1",
+    "process": "111 / 141",
+    "valid_from": "2024-01-11",
+    "valid_until": "2027-01-11",
+    "certificate": "WQ-07-24"
+   },
+   "refs": []
+  },
+  {
+   "type": "welder",
+   "id": "W-12",
+   "row": 3,
+   "attrs": {
+    "name": "M. Ferreira",
+    "standard": "ISO 9606-1",
+    "process": "111 / 141",
+    "valid_from": "2023-03-03",
+    "valid_until": "2026-03-03",
+    "certificate": "WQ-12-23"
+   },
+   "refs": []
+  },
+  {
+   "type": "welder",
+   "id": "W-15",
+   "row": 4,
+   "attrs": {
+    "name": "A. Kowalski",
+    "standard": "ISO 9606-1",
+    "process": "135",
+    "valid_from": "2025-06-30",
+    "valid_until": "2027-06-30",
+    "certificate": "WQ-15-25"
+   },
+   "refs": []
+  }
+ ]
+}

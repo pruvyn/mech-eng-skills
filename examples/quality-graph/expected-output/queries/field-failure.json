@@ -1,0 +1,220 @@
+{
+ "kind": "common",
+ "view": "radial",
+ "title": "Common cause for IMP-23-0412",
+ "summary": "Impeller stage 2 · C-2398 (serial IMP-23-0412) shares 7 node(s) with other parts. Most shared: Example Forge AG with 6; NI-14 R. Albers with 4; C-2398 with 4. Narrowest shared link: Heat treatment HT-0388, shared with 2 other part(s) of other heats.",
+ "roots": [
+  "part:IMP230412"
+ ],
+ "statuses": {
+  "part:IMP230412": "root",
+  "supplier:EXAMPLEFORGE": "warn",
+  "ndt_inspector:NI14": "warn",
+  "machine:C2398": "warn",
+  "assembly:ROTORC2398": "warn",
+  "ht_batch:HT0388": "warn",
+  "ndt_report:UT3301": "warn",
+  "heat:4711": "warn",
+  "part:CS23019": "hit",
+  "part:IMP230411": "hit",
+  "part:IMP230413": "hit",
+  "part:IMP240102": "warn",
+  "machine:C2401": "warn",
+  "part:IMP240103": "warn",
+  "part:IMP240104": "warn",
+  "part:IMP240105": "warn",
+  "part:SH23077": "hit"
+ },
+ "rows": [
+  {
+   "status": "hit",
+   "pill": "FAILED",
+   "item": "Impeller stage 2 · C-2398",
+   "detail": "Field failure 2 Nov 2026: crack of about 14 mm at the blade root, found by borescope inspection at 1,920 operating hours",
+   "source": "field-report_FR-2398-01.pdf p. 1",
+   "node": "part:IMP230412"
+  },
+  {
+   "status": "warn",
+   "pill": "6 OTHER",
+   "item": "Supplier Example Forge AG",
+   "detail": "Shared with 6 other part(s): Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 3 · C-2398 (IMP-23-0413, shipped), Impeller stage 1 · C-2401 (IMP-24-0102), Impeller stage 2 · C-2401 (IMP-24-0103), Impeller stage 3 · C-2401 (IMP-24-0104), Impeller stage 4 · C-2401 (IMP-24-0105). Machines: C-2398, C-2401",
+   "source": "MC-1187_H-4711.pdf p. 1",
+   "node": "supplier:EXAMPLEFORGE"
+  },
+  {
+   "status": "warn",
+   "pill": "4 OTHER",
+   "item": "NDT inspector NI-14 R. Albers",
+   "detail": "Shared with 4 other part(s): Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 3 · C-2398 (IMP-23-0413, shipped), Impeller stage 1 · C-2401 (IMP-24-0102), Impeller stage 2 · C-2401 (IMP-24-0103). Machines: C-2398, C-2401. Heats of the other parts: H-4711, H-4890",
+   "source": "qualifications.xlsx, sheet NDT personnel, row 3 (L03-NDT-PERSONNEL)",
+   "node": "ndt_inspector:NI14"
+  },
+  {
+   "status": "warn",
+   "pill": "4 OTHER",
+   "item": "Machine C-2398",
+   "detail": "Shared with 4 other part(s): Casing · C-2398 (CS-23-019, shipped), Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 3 · C-2398 (IMP-23-0413, shipped), Shaft · C-2398 (SH-23-077, shipped). Machines: C-2398. Heats of the other parts: H-3302, H-4711, H-4890, H-5120",
+   "source": "shipping-release_SR-2398.pdf p. 1",
+   "node": "machine:C2398"
+  },
+  {
+   "status": "warn",
+   "pill": "3 OTHER",
+   "item": "Assembly Rotor C-2398",
+   "detail": "Shared with 3 other part(s): Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 3 · C-2398 (IMP-23-0413, shipped), Shaft · C-2398 (SH-23-077, shipped). Machines: C-2398. Heats of the other parts: H-3302, H-4711, H-4890",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 5 (L01-AS-BUILT)",
+   "node": "assembly:ROTORC2398"
+  },
+  {
+   "status": "warn",
+   "pill": "2 OTHER",
+   "item": "Heat treatment HT-0388",
+   "detail": "Shared with 2 other part(s): Impeller stage 3 · C-2398 (IMP-23-0413, shipped), Impeller stage 2 · C-2401 (IMP-24-0103). Machines: C-2398, C-2401. Heats of the other parts: H-4890",
+   "source": "heat-treatment-records_Example-Forge.pdf p. 2 (HT-0388)",
+   "node": "ht_batch:HT0388"
+  },
+  {
+   "status": "warn",
+   "pill": "2 OTHER",
+   "item": "NDT report UT-3301 · 5 Dec 2025",
+   "detail": "Shared with 2 other part(s): Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 3 · C-2398 (IMP-23-0413, shipped). Machines: C-2398. Heats of the other parts: H-4711, H-4890",
+   "source": "ndt-reports_24-117.pdf p. 4 (UT-3301)",
+   "node": "ndt_report:UT3301"
+  },
+  {
+   "status": "warn",
+   "pill": "2 OTHER",
+   "item": "Heat H-4711",
+   "detail": "Shared with 2 other part(s): Impeller stage 1 · C-2398 (IMP-23-0411, shipped), Impeller stage 1 · C-2401 (IMP-24-0102). Machines: C-2398, C-2401",
+   "source": "MC-1187_H-4711.pdf p. 1",
+   "node": "heat:4711"
+  }
+ ],
+ "data": {
+  "center": "part:IMP230412",
+  "shared": [
+   {
+    "node": "supplier:EXAMPLEFORGE",
+    "count": 6,
+    "others": [
+     "part:IMP230411",
+     "part:IMP230413",
+     "part:IMP240102",
+     "part:IMP240103",
+     "part:IMP240104",
+     "part:IMP240105"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "ndt_inspector:NI14",
+    "count": 4,
+    "others": [
+     "part:IMP230411",
+     "part:IMP230413",
+     "part:IMP240102",
+     "part:IMP240103"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "machine:C2398",
+    "count": 4,
+    "others": [
+     "part:CS23019",
+     "part:IMP230411",
+     "part:IMP230413",
+     "part:SH23077"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "assembly:ROTORC2398",
+    "count": 3,
+    "others": [
+     "part:IMP230411",
+     "part:IMP230413",
+     "part:SH23077"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "ht_batch:HT0388",
+    "count": 2,
+    "others": [
+     "part:IMP230413",
+     "part:IMP240103"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "ndt_report:UT3301",
+    "count": 2,
+    "others": [
+     "part:IMP230411",
+     "part:IMP230413"
+    ],
+    "different_heats": true
+   },
+   {
+    "node": "heat:4711",
+    "count": 2,
+    "others": [
+     "part:IMP230411",
+     "part:IMP240102"
+    ],
+    "different_heats": false
+   }
+  ],
+  "others": [
+   {
+    "node": "part:CS23019",
+    "machine": "C-2398",
+    "shipped": true
+   },
+   {
+    "node": "part:IMP230411",
+    "machine": "C-2398",
+    "shipped": true
+   },
+   {
+    "node": "part:IMP230413",
+    "machine": "C-2398",
+    "shipped": true
+   },
+   {
+    "node": "part:IMP240102",
+    "machine": "C-2401",
+    "shipped": false
+   },
+   {
+    "node": "part:IMP240103",
+    "machine": "C-2401",
+    "shipped": false
+   },
+   {
+    "node": "part:IMP240104",
+    "machine": "C-2401",
+    "shipped": false
+   },
+   {
+    "node": "part:IMP240105",
+    "machine": "C-2401",
+    "shipped": false
+   },
+   {
+    "node": "part:SH23077",
+    "machine": "C-2398",
+    "shipped": true
+   }
+  ],
+  "strongest": "ht_batch:HT0388"
+ },
+ "command": "$ python graph_query.py common IMP-23-0412",
+ "question": "Impeller stage 2 of C-2398 cracked in service. What does it share with other parts?",
+ "answer": "The cracked impeller (stage 2 of C-2398, IMP-23-0412) shares seven nodes with other parts. Supplier, UT inspector, rotor and machine are shared widely and point nowhere in particular. The narrowest link is furnace run HT-0388: it also treated impeller stage 3 of C-2398 (shipped, same machine) and impeller stage 2 of C-2401 (in the shop), both from heat H-4890, not H-4711. UT report UT-3301 also covers impellers 1 and 3 of C-2398. If heat treatment is a suspected cause, the two impellers of HT-0388 in two machines share it; the heat alone would point to H-4711 only. The graph shows shared history, not the cause.",
+ "name": "field-failure",
+ "seq": 5,
+ "tab": "Field failure"
+}

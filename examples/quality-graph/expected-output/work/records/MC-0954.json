@@ -1,0 +1,62 @@
+{
+ "document": {
+  "id": "MC-0954",
+  "type": "material_certificate",
+  "file": "MC-0954_H-3302.pdf",
+  "file_id": "F02",
+  "pages": "1",
+  "title": "Inspection certificate EN 10204 3.1 MC-0954",
+  "issuer": "Example Steel Mills",
+  "date": "2025-10-07",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "certificate",
+   "id": "MC-0954",
+   "page": 1,
+   "attrs": {
+    "cert_type": "3.1",
+    "date": "2025-10-07",
+    "grade": "34CrNiMo6 (1.6582)",
+    "purchase_order": "4500230954",
+    "items": [
+     {
+      "heat": "H-3302",
+      "pieces": 1,
+      "weight": 980,
+      "weight_unit": "kg",
+      "product_form": "bar",
+      "grade": "34CrNiMo6 (1.6582)",
+      "page": 1,
+      "identification": "Bar no. 3302-07",
+      "chemistry": {
+       "C": "0.34",
+       "Si": "0.27",
+       "Mn": "0.68",
+       "P": "0.011",
+       "S": "0.004",
+       "Cr": "1.52",
+       "Ni": "1.48",
+       "Mo": "0.21"
+      },
+      "mechanical": {
+       "Rp0.2 MPa": "812",
+       "Rm MPa": "968",
+       "A %": "15",
+       "Z %": "58",
+       "KV J": "71"
+      }
+     }
+    ]
+   },
+   "refs": [
+    {
+     "type": "supplier",
+     "id": "Example Steel Mills",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

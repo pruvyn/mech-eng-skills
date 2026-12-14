@@ -1,0 +1,30 @@
+{
+ "document": {
+  "id": "DR-205",
+  "type": "dimensional_report",
+  "file": "dimensional-reports_24-117.pdf",
+  "file_id": "F13",
+  "pages": "6",
+  "title": "Dimensional inspection report DR-205",
+  "date": "2026-08-05",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "dim_report",
+   "id": "DR-205",
+   "page": 6,
+   "attrs": {
+    "date": "2026-08-05",
+    "result": "within tolerance"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "CS-24-004"
+    }
+   ],
+   "note": "The instrument column is empty on all three characteristics."
+  }
+ ]
+}

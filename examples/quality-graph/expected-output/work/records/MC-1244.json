@@ -1,0 +1,62 @@
+{
+ "document": {
+  "id": "MC-1244",
+  "type": "material_certificate",
+  "file": "MC-1244_H-4890.pdf",
+  "file_id": "F05",
+  "pages": "1",
+  "title": "Inspection certificate EN 10204 3.1 MC-1244",
+  "issuer": "Example Forge AG",
+  "date": "2025-12-19",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "certificate",
+   "id": "MC-1244",
+   "page": 1,
+   "attrs": {
+    "cert_type": "3.1",
+    "date": "2025-12-19",
+    "grade": "X3CrNiMo13-4 (1.4313)",
+    "purchase_order": "4500231244",
+    "items": [
+     {
+      "heat": "H-4890",
+      "pieces": 3,
+      "weight": 1245,
+      "weight_unit": "kg",
+      "product_form": "forging",
+      "grade": "X3CrNiMo13-4 (1.4313)",
+      "page": 1,
+      "identification": "Forging no. F-4890-1 to F-4890-3",
+      "chemistry": {
+       "C": "0.031",
+       "Si": "0.38",
+       "Mn": "0.69",
+       "P": "0.021",
+       "S": "0.003",
+       "Cr": "12.64",
+       "Ni": "4.07",
+       "Mo": "0.55"
+      },
+      "mechanical": {
+       "Rp0.2 MPa": "735",
+       "Rm MPa": "852",
+       "A %": "20",
+       "Z %": "66",
+       "KV J": "88"
+      }
+     }
+    ]
+   },
+   "refs": [
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "kind": "trace",
+ "view": "timeline",
+ "title": "Trace Instrument MS-0815",
+ "summary": "4 records of Instrument MS-0815; 3 after the last passed calibration (12 Mar 2026) (DR-201, DR-202, DR-203), 1 before (DR-198). They reach 3 part(s), 0 of them in shipped machines.",
+ "roots": [
+  "instrument:MS0815"
+ ],
+ "statuses": {
+  "instrument:MS0815": "root",
+  "dim_report:DR198": "ok",
+  "dim_report:DR201": "hit",
+  "dim_report:DR202": "hit",
+  "dim_report:DR203": "hit",
+  "part:IMP240102": "warn",
+  "part:SH24012": "warn",
+  "part:DI24021": "warn",
+  "assembly:ROTORC2401": "warn",
+  "assembly:DIAPHRAGMSC2401": "warn",
+  "hold_point:C2401/HP09": "warn",
+  "machine:C2401": "warn"
+ },
+ "rows": [
+  {
+   "status": "ok",
+   "pill": "NOT AFFECTED",
+   "item": "DR-198 · 20 Feb 2026",
+   "detail": "20 Feb 2026, before the window. Impeller stage 1 · C-2398",
+   "source": "dimensional-reports_24-117.pdf p. 1 (DR-198)",
+   "node": "dim_report:DR198"
+  },
+  {
+   "status": "hit",
+   "pill": "AFFECTED",
+   "item": "DR-201 · 8 Apr 2026",
+   "detail": "8 Apr 2026, after the last passed calibration (12 Mar 2026). Impeller stage 1 · C-2401",
+   "source": "dimensional-reports_24-117.pdf p. 2 (DR-201)",
+   "node": "dim_report:DR201"
+  },
+  {
+   "status": "hit",
+   "pill": "AFFECTED",
+   "item": "DR-202 · 22 Jun 2026",
+   "detail": "22 Jun 2026, after the last passed calibration (12 Mar 2026). Shaft · C-2401",
+   "source": "dimensional-reports_24-117.pdf p. 3 (DR-202)",
+   "node": "dim_report:DR202"
+  },
+  {
+   "status": "hit",
+   "pill": "AFFECTED",
+   "item": "DR-203 · 30 Jul 2026",
+   "detail": "30 Jul 2026, after the last passed calibration (12 Mar 2026). Diaphragm 1 · C-2401",
+   "source": "dimensional-reports_24-117.pdf p. 4 (DR-203)",
+   "node": "dim_report:DR203"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Impeller stage 1 · C-2401",
+   "detail": "Serial IMP-24-0102. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 11 (L01-AS-BUILT)",
+   "node": "part:IMP240102"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Shaft · C-2401",
+   "detail": "Serial SH-24-012. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "part:SH24012"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Diaphragm 1 · C-2401",
+   "detail": "Serial DI-24-021. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 17 (L01-AS-BUILT)",
+   "node": "part:DI24021"
+  },
+  {
+   "status": "warn",
+   "pill": "CHECK",
+   "item": "HP-09 Rotor balancing",
+   "detail": "done, signed 14 Aug 2026",
+   "source": "itp_C-2401_rev3.pdf p. 1 (ITP-2401)",
+   "node": "hold_point:C2401/HP09"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "C-2401",
+   "detail": "In the shop, shipment planned 15 Jan 2027",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "machine:C2401"
+  }
+ ],
+ "data": {
+  "direction": "downstream",
+  "markers": [
+   {
+    "date": "2025-09-10",
+    "kind": "pass",
+    "label": "passed 10 Sep 2025",
+    "source": "calibration-register.xlsx, sheet Register, row 2 (L04-CALIBRATION)"
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "pass",
+    "label": "passed 12 Mar 2026",
+    "source": "calibration-register.xlsx, sheet Register, row 5 (L04-CALIBRATION)"
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "fail",
+    "label": "failed 10 Sep 2026",
+    "source": "calibration-register.xlsx, sheet Register, row 8 (L04-CALIBRATION)"
+   }
+  ],
+  "window": {
+   "from": "2026-03-12",
+   "to": "2026-09-10",
+   "why": "after the last passed calibration (12 Mar 2026)"
+  },
+  "items": [
+   {
+    "node": "dim_report:DR198",
+    "date": "2026-02-20",
+    "status": "ok"
+   },
+   {
+    "node": "dim_report:DR201",
+    "date": "2026-04-08",
+    "status": "hit"
+   },
+   {
+    "node": "dim_report:DR202",
+    "date": "2026-06-22",
+    "status": "hit"
+   },
+   {
+    "node": "dim_report:DR203",
+    "date": "2026-07-30",
+    "status": "hit"
+   }
+  ]
+ },
+ "command": "$ python graph_query.py trace instrument:MS-0815 --downstream",
+ "question": "Caliper MS-0815 failed calibration on 10 Sep 2026. What did we measure with it?",
+ "answer": "Caliper MS-0815 was used on four dimensional reports. DR-201, DR-202 and DR-203 were measured after its last passed calibration on 12 Mar 2026 and before the failed one on 10 Sep 2026, so their results are open to question: impeller stage 1, shaft and diaphragm 1 of C-2401, none shipped. DR-198 from 20 Feb 2026 lies before the last passed calibration. DR-202 was also measured with a second instrument, MM-0210. Whether to re-measure is for the quality manager to decide.",
+ "name": "caliper",
+ "seq": 2,
+ "tab": "Instrument out of tolerance"
+}

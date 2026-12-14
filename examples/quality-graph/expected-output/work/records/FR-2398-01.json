@@ -1,0 +1,33 @@
+{
+ "document": {
+  "id": "FR-2398-01",
+  "type": "field_report",
+  "file": "field-report_FR-2398-01.pdf",
+  "file_id": "F16",
+  "pages": "1",
+  "title": "Field failure report",
+  "issuer": "Example Refining Co.",
+  "date": "2026-11-04",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "part",
+   "id": "IMP-23-0412",
+   "page": 1,
+   "attrs": {
+    "field_failure": {
+     "date": "2026-11-02",
+     "description": "crack of about 14 mm at the blade root, found by borescope inspection at 1,920 operating hours",
+     "report": "FR-2398-01"
+    }
+   },
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2398"
+    }
+   ]
+  }
+ ]
+}

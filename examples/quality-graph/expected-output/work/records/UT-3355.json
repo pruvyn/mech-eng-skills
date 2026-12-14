@@ -1,0 +1,38 @@
+{
+ "document": {
+  "id": "UT-3355",
+  "type": "ndt_report",
+  "file": "ndt-reports_24-117.pdf",
+  "file_id": "F12",
+  "pages": "5",
+  "title": "NDT report UT UT-3355",
+  "date": "2025-12-08",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "ndt_report",
+   "id": "UT-3355",
+   "page": 5,
+   "attrs": {
+    "date": "2025-12-08",
+    "method": "UT",
+    "result": "Accepted"
+   },
+   "refs": [
+    {
+     "type": "ndt_inspector",
+     "id": "NI-14"
+    },
+    {
+     "type": "part",
+     "id": "IMP-24-0102"
+    },
+    {
+     "type": "part",
+     "id": "IMP-24-0103"
+    }
+   ]
+  }
+ ]
+}

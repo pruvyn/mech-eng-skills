@@ -1,0 +1,130 @@
+{
+ "document": {
+  "id": "L04-CALIBRATION",
+  "type": "calibration_register",
+  "file": "calibration-register.xlsx",
+  "sheet": "Register",
+  "title": "calibration-register.xlsx, Register",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "instrument",
+   "id": "MS-0815",
+   "row": 2,
+   "attrs": {
+    "description": "Caliper 0-300 mm",
+    "calibrations": [
+     {
+      "date": "2025-09-10",
+      "result": "passed",
+      "certificate": "KC-0815-25",
+      "next_due": "2026-03-10"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "MM-0210",
+   "row": 3,
+   "attrs": {
+    "description": "Outside micrometer 100-125 mm",
+    "calibrations": [
+     {
+      "date": "2025-05-02",
+      "result": "passed",
+      "certificate": "KC-0210-25",
+      "next_due": "2026-05-02"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "HG-0033",
+   "row": 4,
+   "attrs": {
+    "description": "Height gauge 600 mm",
+    "calibrations": [
+     {
+      "date": "2026-01-20",
+      "result": "passed",
+      "certificate": "KC-0033-26",
+      "next_due": "2027-01-20"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "MS-0815",
+   "row": 5,
+   "attrs": {
+    "description": "Caliper 0-300 mm",
+    "calibrations": [
+     {
+      "date": "2026-03-12",
+      "result": "passed",
+      "certificate": "KC-0815-26A",
+      "next_due": "2026-09-12"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "MS-0816",
+   "row": 6,
+   "attrs": {
+    "description": "Caliper 0-300 mm",
+    "calibrations": [
+     {
+      "date": "2026-04-15",
+      "result": "passed",
+      "certificate": "KC-0816-26",
+      "next_due": "2026-10-15"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "MM-0210",
+   "row": 7,
+   "attrs": {
+    "description": "Outside micrometer 100-125 mm",
+    "calibrations": [
+     {
+      "date": "2026-05-02",
+      "result": "passed",
+      "certificate": "KC-0210-26",
+      "next_due": "2027-05-02"
+     }
+    ]
+   },
+   "refs": []
+  },
+  {
+   "type": "instrument",
+   "id": "MS-0815",
+   "row": 8,
+   "attrs": {
+    "description": "Caliper 0-300 mm",
+    "calibrations": [
+     {
+      "date": "2026-09-10",
+      "result": "failed, out of tolerance +0.04 mm",
+      "certificate": "KC-0815-26B"
+     }
+    ]
+   },
+   "refs": []
+  }
+ ]
+}

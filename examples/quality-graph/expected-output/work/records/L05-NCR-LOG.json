@@ -1,0 +1,115 @@
+{
+ "document": {
+  "id": "L05-NCR-LOG",
+  "type": "ncr_log",
+  "file": "ncr-log_24-117.xlsx",
+  "sheet": "NCR log",
+  "title": "ncr-log_24-117.xlsx, NCR log",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "ncr",
+   "id": "NCR-027",
+   "row": 2,
+   "attrs": {
+    "date": "2026-01-12",
+    "cause": "Porosity",
+    "description": "Porosity in split flange face after rough machining",
+    "status": "Closed",
+    "closed_date": "2026-02-02",
+    "machine": "C-2398",
+    "part_description": "Casing"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "CS-23-019",
+     "row": 2
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 2
+    }
+   ]
+  },
+  {
+   "type": "ncr",
+   "id": "NCR-029",
+   "row": 3,
+   "attrs": {
+    "date": "2026-04-20",
+    "cause": "porosity",
+    "description": "Porosity cluster at vane root, repair welded WN-04",
+    "status": "Closed",
+    "closed_date": "2026-05-20",
+    "machine": "C-2401",
+    "part_description": "Diaphragm 1"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "DI-24-021",
+     "row": 3
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 3
+    }
+   ]
+  },
+  {
+   "type": "ncr",
+   "id": "NCR-030",
+   "row": 4,
+   "attrs": {
+    "date": "2026-03-02",
+    "cause": "Surface indication",
+    "description": "Linear indication on hub face after machining, removed by grinding",
+    "status": "Closed",
+    "closed_date": "2026-03-09",
+    "machine": "C-2401",
+    "part_description": "Impeller stage 2"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "IMP-24-0103",
+     "row": 4
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 4
+    }
+   ]
+  },
+  {
+   "type": "ncr",
+   "id": "NCR-031",
+   "row": 5,
+   "attrs": {
+    "date": "2026-03-25",
+    "cause": "Porosity",
+    "description": "Porosity at nozzle boss, repair welded WN-02, re-test open",
+    "status": "Open",
+    "machine": "C-2401",
+    "part_description": "Casing"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "CS-24-004",
+     "row": 5
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 5
+    }
+   ]
+  }
+ ]
+}

@@ -18,6 +18,8 @@ Every machinery project drowns in documents that have to be checked against othe
 
 These skills do that comparison work with Claude and show every step, so you can check the result instead of redoing it. They are free, open and small enough to adapt to your company's way of working.
 
+**New:** [quality-graph](#quality-graph) links all quality records of an order into one graph you can ask questions, with an animated viewer.
+
 ## Installation
 
 You need [Claude Code](https://code.claude.com/docs/en/overview) and [Python](https://www.python.org/downloads/) 3.10 or newer.
@@ -82,6 +84,47 @@ You order forged bars with a material data sheet attached. The certificate arriv
 You get `report.xlsx` with every requirement, its source, what the certificate shows, the page and a status: `DEVIATION`, `NOT STATED`, `UNCLEAR`, `NOT VERIFIED` or `OK`. The same as text in `report.md`.
 
 Try it on the [fictitious sample documents](examples/material-certificate-check/): an order with data sheet, a certificate with six planted findings (also as a poor scan) and a clean one with values exactly on the limits.
+
+### quality-graph
+
+<p align="center">
+  <img alt="Animated tour of the quality graph: documents are read, linked into a graph, then four questions are answered in their own views" src="examples/quality-graph/quality-graph-loop.gif" width="480">
+</p>
+
+Turns the quality records of an order into one graph you can ask questions.
+
+The records of a machine are spread over dozens of documents: material certificates, heat treatment charts, weld maps, welder qualifications, NDT reports, dimensional reports, the calibration register, the as-built list, the NCR log, the ITP. Each one is checked on its own. The questions that matter run across them: "the forge blocked this heat, where did it go?" or "this impeller cracked in service, what else came out of the same furnace?" Answering them by hand takes days of searching through binders.
+
+**How it works**
+
+1. **Claude reads every page** and writes down every identifier with its page: certificate, heat, forging number, serial, weld, welder, furnace run, NDT report, instrument, NCR, hold point. Excel lists are read by a script. A coverage check makes sure no identifier on any page is skipped, and anything unreadable stays marked as unclear.
+2. **Python links them into a graph.** Spellings like "H-4711", "Heat 4711" and "4711" are joined and listed. Nothing is linked by judgement.
+3. **You ask in plain language.** Claude turns the question into a fixed query, the script computes the answer, and every line of the answer names its document and page.
+
+**Questions it answers**
+
+| Question | View in the viewer |
+|---|---|
+| The supplier blocked a heat. Which parts and which machines, shipped or still in the shop? | flow from heat to machine, lit hop by hop |
+| A gauge failed calibration. Which measurements fall between the last pass and the failure? | time axis with the window shaded |
+| A welder's qualification had expired. Which welds came after? | time axis |
+| A part failed in the field. What does it share with other parts (heat, furnace run, inspector, supplier) and where are those parts now? | radial view around the failed part |
+| Do the certificates cover every part that claims a heat? 3 forgings delivered, 4 parts claim them? | mass balance, the extra part falls outside |
+| Do NCRs repeat at one supplier or for one cause? | bubble matrix supplier by cause |
+| Show every record behind one part, with the warnings that come along. | evidence tree |
+| What could not be linked, and what contradicts itself? An NDT report dated before its weld, a piece number outside its certificate, a part without a certificate. | loose ends |
+
+**What you get**
+
+- `graph.json`: the whole graph, every node and link with its source.
+- `summary.md` and `loose_ends.md`: readable overview, open links and contradictions.
+- `viewer.html`: one file, works offline, no server. One tab per question, each in its own animated view, "Play all" for a presentation. Hover any node to see document and page.
+
+**Limits.** The graph can only link what is written on the documents: a dimensional report without an instrument number cannot be traced to the instrument, and the graph says so. Qualification dates, calibration history and which serial went into which machine usually live in lists, not in the record book, so bring those lists. A large record book takes time to read. The skill never releases or rejects anything: it lists what it found for the quality manager.
+
+Try it on the [fictitious order](examples/quality-graph/): two centrifugal compressors, one shipped, one in the shop, 33 documents with nine planted findings. To see the result without running anything, download [`viewer.html`](examples/quality-graph/expected-output/viewer.html) from the example output and open it in your browser.
+
+The idea of turning engineering documents into a graph you can question comes from Scott Duncan's open-source [P&ID to knowledge graph](https://github.com/scottduncanai/pid-to-knowledge-graph) skill for process plants. This skill does the same for quality records.
 
 ### Coming next
 

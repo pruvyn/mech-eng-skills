@@ -1,0 +1,33 @@
+{
+ "document": {
+  "id": "DR-204",
+  "type": "dimensional_report",
+  "file": "dimensional-reports_24-117.pdf",
+  "file_id": "F13",
+  "pages": "5",
+  "title": "Dimensional inspection report DR-204",
+  "date": "2026-07-02",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "dim_report",
+   "id": "DR-204",
+   "page": 5,
+   "attrs": {
+    "date": "2026-07-02",
+    "result": "within tolerance"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "IMP-24-0103"
+    },
+    {
+     "type": "instrument",
+     "id": "MM-0210"
+    }
+   ]
+  }
+ ]
+}

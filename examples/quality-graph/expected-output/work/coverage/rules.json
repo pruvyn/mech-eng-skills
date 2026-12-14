@@ -1,0 +1,32 @@
+[
+ {
+  "id": "B02",
+  "reason": "machine number in a report header; the part to machine link comes from the as-built list",
+  "regex": "^C-\\d{4}$"
+ },
+ {
+  "id": "B03",
+  "reason": "drawing numbers",
+  "line_regex": "DWG"
+ },
+ {
+  "id": "B04",
+  "reason": "column header of the mechanical test table",
+  "token": "Rp0.2"
+ },
+ {
+  "id": "B05",
+  "reason": "casting pattern numbers",
+  "line_regex": "pattern"
+ },
+ {
+  "id": "B06",
+  "reason": "thermocouple numbers of the furnace chart",
+  "regex": "^TC\\d$"
+ },
+ {
+  "id": "B07",
+  "reason": "furnace survey report number",
+  "regex": "^SV-F\\d-"
+ }
+]

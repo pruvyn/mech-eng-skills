@@ -1,0 +1,81 @@
+{
+ "kind": "trace",
+ "view": "flow",
+ "title": "Trace Heat H-4711",
+ "summary": "3 part(s) reached from Heat H-4711: 2 in C-2398 (shipped), 1 in C-2401.",
+ "roots": [
+  "heat:4711"
+ ],
+ "statuses": {
+  "heat:4711": "root",
+  "part:IMP230411": "hit",
+  "part:IMP230412": "hit",
+  "part:IMP240102": "warn",
+  "assembly:ROTORC2398": "hit",
+  "machine:C2398": "hit",
+  "assembly:ROTORC2401": "warn",
+  "hold_point:C2401/HP09": "warn",
+  "machine:C2401": "warn",
+  "certificate:MC1187": "info",
+  "supplier:EXAMPLEFORGE": "info"
+ },
+ "rows": [
+  {
+   "status": "hit",
+   "pill": "SHIPPED",
+   "item": "Impeller stage 1 · C-2398",
+   "detail": "Serial IMP-23-0411. In C-2398, shipped 14 Aug 2026 to Example Refining Co.",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 6 (L01-AS-BUILT)",
+   "node": "part:IMP230411"
+  },
+  {
+   "status": "hit",
+   "pill": "SHIPPED",
+   "item": "Impeller stage 2 · C-2398",
+   "detail": "Serial IMP-23-0412. In C-2398, shipped 14 Aug 2026 to Example Refining Co.",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 7 (L01-AS-BUILT)",
+   "node": "part:IMP230412"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Impeller stage 1 · C-2401",
+   "detail": "Serial IMP-24-0102. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 11 (L01-AS-BUILT)",
+   "node": "part:IMP240102"
+  },
+  {
+   "status": "hit",
+   "pill": "SHIPPED",
+   "item": "C-2398",
+   "detail": "Shipped 14 Aug 2026 to Example Refining Co.",
+   "source": "shipping-release_SR-2398.pdf p. 1",
+   "node": "machine:C2398"
+  },
+  {
+   "status": "warn",
+   "pill": "CHECK",
+   "item": "HP-09 Rotor balancing",
+   "detail": "done, signed 14 Aug 2026",
+   "source": "itp_C-2401_rev3.pdf p. 1 (ITP-2401)",
+   "node": "hold_point:C2401/HP09"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "C-2401",
+   "detail": "In the shop, shipment planned 15 Jan 2027",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "machine:C2401"
+  }
+ ],
+ "data": {
+  "direction": "downstream"
+ },
+ "command": "$ python graph_query.py trace 'Heat 4711' --downstream",
+ "question": "Example Forge has blocked heat H-4711. Where did it go?",
+ "answer": "Heat H-4711 (certificate MC-1187) went into three impellers: stage 1 and stage 2 of C-2398, which shipped on 14 Aug 2026 to Example Refining Co., and stage 1 of C-2401, which is still in the shop. The two shipped impellers concern the customer; the one in C-2401 can still be checked before shipment. What to do with each part is for the quality manager to decide.",
+ "name": "blocked-heat",
+ "seq": 1,
+ "tab": "Blocked heat"
+}

@@ -1,0 +1,70 @@
+{
+ "document": {
+  "id": "HT-0391",
+  "type": "heat_treatment_record",
+  "file": "heat-treatment-records_Example-Forge.pdf",
+  "file_id": "F09",
+  "pages": "3",
+  "title": "Heat treatment record HT-0391",
+  "issuer": "Example Forge AG",
+  "date": "2025-12-09",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "ht_batch",
+   "id": "HT-0391",
+   "page": 3,
+   "attrs": {
+    "date": "2025-12-09",
+    "furnace": "F3",
+    "cycle": "Quench and temper"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "IMP-24-0104",
+     "page": 3
+    },
+    {
+     "type": "part",
+     "id": "IMP-24-0105",
+     "page": 3
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0104",
+   "page": 3,
+   "attrs": {
+    "forging_no": "F-4890-3"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890"
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0105",
+   "page": 3,
+   "attrs": {
+    "forging_no": "F-4890-4"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890"
+    }
+   ]
+  }
+ ]
+}

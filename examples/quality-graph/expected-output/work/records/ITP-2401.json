@@ -1,0 +1,72 @@
+{
+ "document": {
+  "id": "ITP-2401",
+  "type": "itp",
+  "file": "itp_C-2401_rev3.pdf",
+  "file_id": "F14",
+  "pages": "1",
+  "title": "Inspection and test plan C-2401",
+  "revision": "3",
+  "date": "2026-08-14",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "hold_point",
+   "id": "HP-09",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "description": "Rotor balancing",
+    "status": "done",
+    "date": "2026-08-14"
+   },
+   "refs": [
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401"
+    }
+   ]
+  },
+  {
+   "type": "hold_point",
+   "id": "HP-12",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "description": "Hydrostatic test",
+    "status": "open"
+   },
+   "refs": [
+    {
+     "type": "assembly",
+     "id": "Casing C-2401"
+    }
+   ]
+  },
+  {
+   "type": "hold_point",
+   "id": "HP-15",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "description": "Mechanical run test",
+    "status": "open"
+   },
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2401"
+    }
+   ]
+  },
+  {
+   "type": "machine",
+   "id": "C-2401",
+   "page": 1,
+   "attrs": {
+    "status": "In the shop, shipment planned 15 Jan 2027"
+   }
+  }
+ ]
+}

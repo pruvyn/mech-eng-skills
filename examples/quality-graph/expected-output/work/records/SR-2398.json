@@ -1,0 +1,35 @@
+{
+ "document": {
+  "id": "SR-2398",
+  "type": "shipping_release",
+  "file": "shipping-release_SR-2398.pdf",
+  "file_id": "F15",
+  "pages": "1",
+  "title": "Shipping release C-2398",
+  "date": "2026-08-14",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "machine",
+   "id": "C-2398",
+   "page": 1,
+   "attrs": {
+    "shipped_date": "2026-08-14",
+    "shipped_date_as_printed": "14 Aug 2026",
+    "customer": "Example Refining Co.",
+    "delivery_note": "DN-26-0815"
+   },
+   "refs": [
+    {
+     "type": "assembly",
+     "id": "Rotor C-2398"
+    },
+    {
+     "type": "assembly",
+     "id": "Casing C-2398"
+    }
+   ]
+  }
+ ]
+}

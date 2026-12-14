@@ -1,0 +1,559 @@
+{
+ "document": {
+  "id": "L01-AS-BUILT",
+  "type": "as_built",
+  "file": "as-built-serial-list_24-117.xlsx",
+  "sheet": "As-built 24-117",
+  "title": "as-built-serial-list_24-117.xlsx, As-built 24-117",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "assembly",
+   "id": "Rotor C-2398",
+   "row": 5,
+   "attrs": {},
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2398",
+     "row": 5
+    }
+   ]
+  },
+  {
+   "type": "machine",
+   "id": "C-2398",
+   "row": 5,
+   "attrs": {},
+   "refs": []
+  },
+  {
+   "type": "part",
+   "id": "SH-23-077",
+   "row": 5,
+   "attrs": {
+    "description": "Shaft",
+    "part_type": "shaft",
+    "position": "100",
+    "material": "1.6582",
+    "raw_weight": 620,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-0954"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-3302",
+     "row": 5
+    },
+    {
+     "type": "supplier",
+     "id": "Example Steel Mills",
+     "row": 5
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2398",
+     "row": 5
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-23-0411",
+   "row": 6,
+   "attrs": {
+    "description": "Impeller stage 1",
+    "part_type": "impeller",
+    "position": "110",
+    "material": "1.4313",
+    "raw_weight": 410,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1187"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4711",
+     "row": 6
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0387",
+     "row": 6
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 6
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2398",
+     "row": 6
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-23-0412",
+   "row": 7,
+   "attrs": {
+    "description": "Impeller stage 2",
+    "part_type": "impeller",
+    "position": "120",
+    "material": "1.4313",
+    "raw_weight": 410,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1187"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "Heat 4711",
+     "row": 7
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0388",
+     "row": 7
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 7
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2398",
+     "row": 7
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-23-0413",
+   "row": 8,
+   "attrs": {
+    "description": "Impeller stage 3",
+    "part_type": "impeller",
+    "position": "130",
+    "material": "1.4313",
+    "raw_weight": 415,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1244"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890",
+     "row": 8
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0388",
+     "row": 8
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 8
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2398",
+     "row": 8
+    }
+   ]
+  },
+  {
+   "type": "assembly",
+   "id": "Casing C-2398",
+   "row": 9,
+   "attrs": {},
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2398",
+     "row": 9
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "CS-23-019",
+   "row": 9,
+   "attrs": {
+    "description": "Casing",
+    "part_type": "casing",
+    "position": "200",
+    "material": "GP240GH",
+    "raw_weight": 2850,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-0870"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-5120",
+     "row": 9
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 9
+    },
+    {
+     "type": "assembly",
+     "id": "Casing C-2398",
+     "row": 9
+    }
+   ]
+  },
+  {
+   "type": "assembly",
+   "id": "Rotor C-2401",
+   "row": 10,
+   "attrs": {},
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2401",
+     "row": 10
+    }
+   ]
+  },
+  {
+   "type": "machine",
+   "id": "C-2401",
+   "row": 10,
+   "attrs": {},
+   "refs": []
+  },
+  {
+   "type": "part",
+   "id": "SH-24-012",
+   "row": 10,
+   "attrs": {
+    "description": "Shaft",
+    "part_type": "shaft",
+    "position": "100",
+    "material": "1.6582",
+    "raw_weight": 640,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1201"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-3415",
+     "row": 10
+    },
+    {
+     "type": "supplier",
+     "id": "Example Steel Mills",
+     "row": 10
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401",
+     "row": 10
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0102",
+   "row": 11,
+   "attrs": {
+    "description": "Impeller stage 1",
+    "part_type": "impeller",
+    "position": "110",
+    "material": "1.4313",
+    "raw_weight": 410,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1187"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "4711",
+     "row": 11
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0387",
+     "row": 11
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 11
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401",
+     "row": 11
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0103",
+   "row": 12,
+   "attrs": {
+    "description": "Impeller stage 2",
+    "part_type": "impeller",
+    "position": "120",
+    "material": "1.4313",
+    "raw_weight": 415,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1244"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890",
+     "row": 12
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0388",
+     "row": 12
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 12
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401",
+     "row": 12
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0104",
+   "row": 13,
+   "attrs": {
+    "description": "Impeller stage 3",
+    "part_type": "impeller",
+    "position": "130",
+    "material": "1.4313",
+    "raw_weight": 415,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1244"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890",
+     "row": 13
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0391",
+     "row": 13
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 13
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401",
+     "row": 13
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "IMP-24-0105",
+   "row": 14,
+   "attrs": {
+    "description": "Impeller stage 4",
+    "part_type": "impeller",
+    "position": "140",
+    "material": "1.4313",
+    "raw_weight": 415,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1244"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-4890",
+     "row": 14
+    },
+    {
+     "type": "ht_batch",
+     "id": "HT-0391",
+     "row": 14
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "row": 14
+    },
+    {
+     "type": "assembly",
+     "id": "Rotor C-2401",
+     "row": 14
+    }
+   ]
+  },
+  {
+   "type": "assembly",
+   "id": "Casing C-2401",
+   "row": 15,
+   "attrs": {},
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2401",
+     "row": 15
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "CS-24-004",
+   "row": 15,
+   "attrs": {
+    "description": "Casing",
+    "part_type": "casing",
+    "position": "200",
+    "material": "GP240GH",
+    "raw_weight": 2870,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1302"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-5188",
+     "row": 15
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 15
+    },
+    {
+     "type": "assembly",
+     "id": "Casing C-2401",
+     "row": 15
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "FL-24-031",
+   "row": 16,
+   "attrs": {
+    "description": "Nozzle flange DN 300",
+    "part_type": "flange",
+    "position": "210",
+    "material": "P250GH",
+    "raw_weight": 85,
+    "raw_weight_unit": "kg"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-6021",
+     "row": 16
+    },
+    {
+     "type": "supplier",
+     "id": "Example Steel Mills",
+     "row": 16
+    },
+    {
+     "type": "assembly",
+     "id": "Casing C-2401",
+     "row": 16
+    }
+   ]
+  },
+  {
+   "type": "assembly",
+   "id": "Diaphragms C-2401",
+   "row": 17,
+   "attrs": {},
+   "refs": [
+    {
+     "type": "machine",
+     "id": "C-2401",
+     "row": 17
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "DI-24-021",
+   "row": 17,
+   "attrs": {
+    "description": "Diaphragm 1",
+    "part_type": "diaphragm",
+    "position": "310",
+    "material": "GP240GH",
+    "raw_weight": 380,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1310"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-7004",
+     "row": 17
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 17
+    },
+    {
+     "type": "assembly",
+     "id": "Diaphragms C-2401",
+     "row": 17
+    }
+   ]
+  },
+  {
+   "type": "part",
+   "id": "DI-24-022",
+   "row": 18,
+   "attrs": {
+    "description": "Diaphragm 2",
+    "part_type": "diaphragm",
+    "position": "320",
+    "material": "GP240GH",
+    "raw_weight": 380,
+    "raw_weight_unit": "kg",
+    "certificate_cited": "MC-1310"
+   },
+   "refs": [
+    {
+     "type": "heat",
+     "id": "H-7004",
+     "row": 18
+    },
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "row": 18
+    },
+    {
+     "type": "assembly",
+     "id": "Diaphragms C-2401",
+     "row": 18
+    }
+   ]
+  }
+ ]
+}

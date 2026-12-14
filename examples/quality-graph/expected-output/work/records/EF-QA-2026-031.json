@@ -1,0 +1,42 @@
+{
+ "document": {
+  "id": "EF-QA-2026-031",
+  "type": "supplier_notice",
+  "file": "supplier-letter_EF-QA-2026-031.pdf",
+  "file_id": "F08",
+  "pages": "1",
+  "title": "Quality notification: blocking of heat H-4711",
+  "issuer": "Example Forge AG",
+  "date": "2026-09-08",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "heat",
+   "id": "H-4711",
+   "page": 1,
+   "attrs": {
+    "blocked": {
+     "date": "2026-09-08",
+     "by": "Example Forge AG",
+     "reason": "impact energy below the order requirement in a retest of retained samples"
+    },
+    "grade": "X3CrNiMo13-4",
+    "forgings": "F-4711-1 to F-4711-3",
+    "purchase_order": "4500231187"
+   },
+   "refs": [
+    {
+     "type": "certificate",
+     "id": "MC-1187",
+     "page": 1
+    },
+    {
+     "type": "supplier",
+     "id": "Example Forge AG",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

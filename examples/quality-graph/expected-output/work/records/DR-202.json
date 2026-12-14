@@ -1,0 +1,37 @@
+{
+ "document": {
+  "id": "DR-202",
+  "type": "dimensional_report",
+  "file": "dimensional-reports_24-117.pdf",
+  "file_id": "F13",
+  "pages": "3",
+  "title": "Dimensional inspection report DR-202",
+  "date": "2026-06-22",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "dim_report",
+   "id": "DR-202",
+   "page": 3,
+   "attrs": {
+    "date": "2026-06-22",
+    "result": "within tolerance"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "SH-24-012"
+    },
+    {
+     "type": "instrument",
+     "id": "MM-0210"
+    },
+    {
+     "type": "instrument",
+     "id": "MS-0815"
+    }
+   ]
+  }
+ ]
+}

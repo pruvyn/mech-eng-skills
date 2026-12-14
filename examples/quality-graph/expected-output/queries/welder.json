@@ -1,0 +1,126 @@
+{
+ "kind": "trace",
+ "view": "timeline",
+ "title": "Trace Welder W-12",
+ "summary": "3 records of Welder W-12; 2 after the qualification expired (3 Mar 2026) (WN-01, WN-02), 1 before (WN-05). They reach 2 part(s), 0 of them in shipped machines.",
+ "roots": [
+  "welder:W12"
+ ],
+ "statuses": {
+  "welder:W12": "root",
+  "weld:C2398/WN05": "ok",
+  "weld:C2401/WN01": "hit",
+  "weld:C2401/WN02": "hit",
+  "ndt_report:RT2240": "hit",
+  "part:CS24004": "warn",
+  "part:FL24031": "warn",
+  "ncr:NCR031": "hit",
+  "ndt_report:PT2251": "hit",
+  "assembly:CASINGC2401": "warn",
+  "hold_point:C2401/HP12": "warn",
+  "machine:C2401": "warn"
+ },
+ "rows": [
+  {
+   "status": "ok",
+   "pill": "NOT AFFECTED",
+   "item": "WN-05 · 14 Feb 2026",
+   "detail": "14 Feb 2026, before the window. Casing · C-2398",
+   "source": "weld-map_C-2398.pdf p. 1 (WM-2398)",
+   "node": "weld:C2398/WN05"
+  },
+  {
+   "status": "hit",
+   "pill": "AFFECTED",
+   "item": "WN-01 · 10 Mar 2026",
+   "detail": "10 Mar 2026, after the qualification expired (3 Mar 2026). Casing · C-2401, Nozzle flange DN 300 · C-2401",
+   "source": "weld-map_C-2401.pdf p. 1 (WM-2401)",
+   "node": "weld:C2401/WN01"
+  },
+  {
+   "status": "hit",
+   "pill": "AFFECTED",
+   "item": "WN-02 · 2 Apr 2026",
+   "detail": "2 Apr 2026, after the qualification expired (3 Mar 2026). Casing · C-2401",
+   "source": "weld-map_C-2401.pdf p. 1 (WM-2401)",
+   "node": "weld:C2401/WN02"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Casing · C-2401",
+   "detail": "Serial CS-24-004. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 15 (L01-AS-BUILT)",
+   "node": "part:CS24004"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "Nozzle flange DN 300 · C-2401",
+   "detail": "Serial FL-24-031. In C-2401, not shipped according to the records",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 16 (L01-AS-BUILT)",
+   "node": "part:FL24031"
+  },
+  {
+   "status": "warn",
+   "pill": "CHECK",
+   "item": "HP-12 Hydrostatic test",
+   "detail": "open",
+   "source": "itp_C-2401_rev3.pdf p. 1 (ITP-2401)",
+   "node": "hold_point:C2401/HP12"
+  },
+  {
+   "status": "warn",
+   "pill": "IN SHOP",
+   "item": "C-2401",
+   "detail": "In the shop, shipment planned 15 Jan 2027",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "machine:C2401"
+  }
+ ],
+ "data": {
+  "direction": "downstream",
+  "markers": [
+   {
+    "date": "2023-03-03",
+    "kind": "pass",
+    "label": "qualified 3 Mar 2023",
+    "source": "qualifications.xlsx, sheet Welders, row 3 (L02-WELDERS)"
+   },
+   {
+    "date": "2026-03-03",
+    "kind": "fail",
+    "label": "expired 3 Mar 2026",
+    "source": "qualifications.xlsx, sheet Welders, row 3 (L02-WELDERS)"
+   }
+  ],
+  "window": {
+   "from": "2026-03-03",
+   "to": null,
+   "why": "after the qualification expired (3 Mar 2026)"
+  },
+  "items": [
+   {
+    "node": "weld:C2398/WN05",
+    "date": "2026-02-14",
+    "status": "ok"
+   },
+   {
+    "node": "weld:C2401/WN01",
+    "date": "2026-03-10",
+    "status": "hit"
+   },
+   {
+    "node": "weld:C2401/WN02",
+    "date": "2026-04-02",
+    "status": "hit"
+   }
+  ]
+ },
+ "command": "$ python graph_query.py trace welder:W-12 --downstream",
+ "question": "Welder W-12's qualification expired on 3 Mar 2026. Which welds came after that?",
+ "answer": "Welder W-12 made three welds. WN-01 (10 Mar 2026) and WN-02 (2 Apr 2026) on casing C-2401 were made after the qualification expired on 3 Mar 2026; they concern the casing and the nozzle flange of C-2401, which is not shipped, and the hydrostatic test HP-12 is still open. WN-02 is also the repair weld named in the open NCR-031. WN-05 on C-2398 (14 Feb 2026) was made while the qualification was valid, but its RT report RT-2210 is dated 28 Jan 2026, before the weld: a date to clarify. The qualification list shows no renewal.",
+ "name": "welder",
+ "seq": 3,
+ "tab": "Expired welder"
+}

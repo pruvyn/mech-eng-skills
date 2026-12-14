@@ -1,0 +1,99 @@
+{
+ "document": {
+  "id": "WM-2401",
+  "type": "weld_map",
+  "file": "weld-map_C-2401.pdf",
+  "file_id": "F11",
+  "pages": "1",
+  "title": "Weld map, casing C-2401",
+  "revision": "2",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "weld",
+   "id": "WN-01",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "date": "2026-03-10",
+    "description": "Nozzle flange to casing",
+    "ndt_required": [
+     "RT"
+    ]
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "FL-24-031"
+    },
+    {
+     "type": "part",
+     "id": "CS-24-004"
+    },
+    {
+     "type": "wps",
+     "id": "WPS-044"
+    },
+    {
+     "type": "welder",
+     "id": "W-12"
+    }
+   ]
+  },
+  {
+   "type": "weld",
+   "id": "WN-02",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "date": "2026-04-02",
+    "description": "Repair weld casing, NCR-031",
+    "ndt_required": [
+     "PT"
+    ]
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "CS-24-004"
+    },
+    {
+     "type": "wps",
+     "id": "WPS-031"
+    },
+    {
+     "type": "welder",
+     "id": "W-12"
+    }
+   ]
+  },
+  {
+   "type": "weld",
+   "id": "WN-04",
+   "scope": "C-2401",
+   "page": 1,
+   "attrs": {
+    "date": "2026-05-11",
+    "description": "Repair weld diaphragm, NCR-029",
+    "ndt_required": [
+     "PT"
+    ]
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "DI-24-021"
+    },
+    {
+     "type": "wps",
+     "id": "WPS-031"
+    },
+    {
+     "type": "welder",
+     "id": "W-07"
+    }
+   ]
+  }
+ ]
+}

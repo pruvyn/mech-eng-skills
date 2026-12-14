@@ -1,0 +1,33 @@
+{
+ "document": {
+  "id": "DR-203",
+  "type": "dimensional_report",
+  "file": "dimensional-reports_24-117.pdf",
+  "file_id": "F13",
+  "pages": "4",
+  "title": "Dimensional inspection report DR-203",
+  "date": "2026-07-30",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "dim_report",
+   "id": "DR-203",
+   "page": 4,
+   "attrs": {
+    "date": "2026-07-30",
+    "result": "within tolerance"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "DI-24-021"
+    },
+    {
+     "type": "instrument",
+     "id": "MS-0815"
+    }
+   ]
+  }
+ ]
+}

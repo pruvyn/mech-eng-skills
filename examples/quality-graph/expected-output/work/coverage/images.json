@@ -1,0 +1,34 @@
+[
+ {
+  "file": "F05",
+  "page": 1,
+  "documents": [
+   "MC-1244"
+  ],
+  "note": "Certificate MC-1244, scanned. All identifiers and values read from the image, enlarged."
+ },
+ {
+  "file": "F09",
+  "page": 2,
+  "documents": [
+   "HT-0388"
+  ],
+  "note": "Heat treatment record HT-0388, scanned. Load table read from the image."
+ },
+ {
+  "file": "F12",
+  "page": 4,
+  "documents": [
+   "UT-3301"
+  ],
+  "note": "UT report UT-3301, scanned. Inspector stamp and three serials read from the image."
+ },
+ {
+  "file": "F13",
+  "page": 3,
+  "documents": [
+   "DR-202"
+  ],
+  "note": "Dimensional report DR-202, scanned. Instrument numbers read per characteristic."
+ }
+]

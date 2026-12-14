@@ -1,0 +1,38 @@
+{
+ "document": {
+  "id": "L03-NDT-PERSONNEL",
+  "type": "ndt_qualifications",
+  "file": "qualifications.xlsx",
+  "sheet": "NDT personnel",
+  "title": "qualifications.xlsx, NDT personnel",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "ndt_inspector",
+   "id": "NI-09",
+   "row": 2,
+   "attrs": {
+    "name": "S. Brenner",
+    "methods": "RT, PT, UT",
+    "level": "2",
+    "standard": "ISO 9712",
+    "valid_until": "2028-02-01"
+   },
+   "refs": []
+  },
+  {
+   "type": "ndt_inspector",
+   "id": "NI-14",
+   "row": 3,
+   "attrs": {
+    "name": "R. Albers",
+    "methods": "UT",
+    "level": "2",
+    "standard": "ISO 9712",
+    "valid_until": "2027-05-15"
+   },
+   "refs": []
+  }
+ ]
+}

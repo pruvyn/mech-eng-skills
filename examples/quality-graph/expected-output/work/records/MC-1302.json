@@ -1,0 +1,62 @@
+{
+ "document": {
+  "id": "MC-1302",
+  "type": "material_certificate",
+  "file": "MC-1302_H-5188.pdf",
+  "file_id": "F06",
+  "pages": "1",
+  "title": "Inspection certificate EN 10204 3.2 MC-1302",
+  "issuer": "Example Castings Ltd",
+  "date": "2026-01-14",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "certificate",
+   "id": "MC-1302",
+   "page": 1,
+   "attrs": {
+    "cert_type": "3.2",
+    "date": "2026-01-14",
+    "grade": "GP240GH (1.0619)",
+    "purchase_order": "4500231302",
+    "items": [
+     {
+      "heat": "H-5188",
+      "pieces": 1,
+      "weight": 2910,
+      "weight_unit": "kg",
+      "product_form": "casting",
+      "grade": "GP240GH (1.0619)",
+      "page": 1,
+      "identification": "Casting no. EC-5188-1",
+      "chemistry": {
+       "C": "0.19",
+       "Si": "0.42",
+       "Mn": "1.02",
+       "P": "0.014",
+       "S": "0.008",
+       "Cr": "0.12",
+       "Ni": "0.09",
+       "Mo": "0.03"
+      },
+      "mechanical": {
+       "Rp0.2 MPa": "281",
+       "Rm MPa": "502",
+       "A %": "25",
+       "Z %": "-",
+       "KV J": "49"
+      }
+     }
+    ]
+   },
+   "refs": [
+    {
+     "type": "supplier",
+     "id": "Example Castings Ltd",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

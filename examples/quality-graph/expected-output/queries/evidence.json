@@ -1,0 +1,210 @@
+{
+ "kind": "evidence",
+ "view": "tree",
+ "title": "Evidence for IMP-24-0102",
+ "summary": "8 records upstream of Impeller stage 1 · C-2401 (serial IMP-24-0102), 3 with a warning carried along.",
+ "roots": [
+  "part:IMP240102"
+ ],
+ "statuses": {
+  "part:IMP240102": "root",
+  "certificate:MC1187": "info",
+  "heat:4711": "hit",
+  "supplier:EXAMPLEFORGE": "info",
+  "ht_batch:HT0387": "info",
+  "ndt_report:UT3355": "info",
+  "ndt_inspector:NI14": "info",
+  "dim_report:DR201": "warn",
+  "instrument:MS0815": "hit",
+  "assembly:ROTORC2401": "info",
+  "hold_point:C2401/HP09": "info",
+  "machine:C2401": "info",
+  "hold_point:C2401/HP15": "info"
+ },
+ "rows": [
+  {
+   "status": "info",
+   "pill": "RECORD",
+   "item": "Certificate 3.1 MC-1187",
+   "detail": "EN 10204 3.1 heat H-4711 X3CrNiMo13-4 (1.4313)",
+   "source": "MC-1187_H-4711.pdf p. 1",
+   "node": "certificate:MC1187"
+  },
+  {
+   "status": "hit",
+   "pill": "RECORD",
+   "item": "Heat H-4711",
+   "detail": "X3CrNiMo13-4",
+   "source": "MC-1187_H-4711.pdf p. 1",
+   "node": "heat:4711"
+  },
+  {
+   "status": "hit",
+   "pill": "WARNING",
+   "item": "Heat H-4711",
+   "detail": "Blocked by Example Forge AG on 8 Sep 2026: impact energy below the order requirement in a retest of retained samples",
+   "source": "supplier-letter_EF-QA-2026-031.pdf p. 1",
+   "node": "heat:4711"
+  },
+  {
+   "status": "info",
+   "pill": "RECORD",
+   "item": "Supplier Example Forge AG",
+   "detail": "",
+   "source": "MC-1187_H-4711.pdf p. 1",
+   "node": "supplier:EXAMPLEFORGE"
+  },
+  {
+   "status": "info",
+   "pill": "RECORD",
+   "item": "Heat treatment HT-0387",
+   "detail": "furnace F2 18 Nov 2025 Quench and temper",
+   "source": "heat-treatment-records_Example-Forge.pdf p. 1 (HT-0387)",
+   "node": "ht_batch:HT0387"
+  },
+  {
+   "status": "info",
+   "pill": "RECORD",
+   "item": "NDT report UT-3355 · 8 Dec 2025",
+   "detail": "UT Accepted",
+   "source": "ndt-reports_24-117.pdf p. 5 (UT-3355)",
+   "node": "ndt_report:UT3355"
+  },
+  {
+   "status": "info",
+   "pill": "RECORD",
+   "item": "NDT inspector NI-14 R. Albers",
+   "detail": "UT level 2, valid until 15 May 2027",
+   "source": "qualifications.xlsx, sheet NDT personnel, row 3 (L03-NDT-PERSONNEL)",
+   "node": "ndt_inspector:NI14"
+  },
+  {
+   "status": "warn",
+   "pill": "RECORD",
+   "item": "Dim. report DR-201 · 8 Apr 2026",
+   "detail": "within tolerance",
+   "source": "dimensional-reports_24-117.pdf p. 2 (DR-201)",
+   "node": "dim_report:DR201"
+  },
+  {
+   "status": "warn",
+   "pill": "WARNING",
+   "item": "Dim. report DR-201 · 8 Apr 2026",
+   "detail": "Measured with MS-0815 on 8 Apr 2026, after its last passed calibration (12 Mar 2026); MS-0815 failed calibration on 10 Sep 2026",
+   "source": "dimensional-reports_24-117.pdf p. 2 (DR-201)",
+   "node": "dim_report:DR201"
+  },
+  {
+   "status": "hit",
+   "pill": "RECORD",
+   "item": "Instrument MS-0815 caliper",
+   "detail": "Caliper 0-300 mm",
+   "source": "calibration-register.xlsx, sheet Register, row 2 (L04-CALIBRATION)",
+   "node": "instrument:MS0815"
+  },
+  {
+   "status": "hit",
+   "pill": "WARNING",
+   "item": "Instrument MS-0815 caliper",
+   "detail": "Failed calibration on 10 Sep 2026, last passed calibration 12 Mar 2026",
+   "source": "calibration-register.xlsx, sheet Register, row 8 (L04-CALIBRATION)",
+   "node": "instrument:MS0815"
+  },
+  {
+   "status": "info",
+   "pill": "CONTEXT",
+   "item": "Assembly Rotor C-2401",
+   "detail": "",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "assembly:ROTORC2401"
+  },
+  {
+   "status": "info",
+   "pill": "CONTEXT",
+   "item": "ITP hold point HP-09 Rotor balancing",
+   "detail": "done, signed 14 Aug 2026",
+   "source": "itp_C-2401_rev3.pdf p. 1 (ITP-2401)",
+   "node": "hold_point:C2401/HP09"
+  },
+  {
+   "status": "info",
+   "pill": "CONTEXT",
+   "item": "Machine C-2401",
+   "detail": "In the shop, shipment planned 15 Jan 2027",
+   "source": "as-built-serial-list_24-117.xlsx, sheet As-built 24-117, row 10 (L01-AS-BUILT)",
+   "node": "machine:C2401"
+  },
+  {
+   "status": "info",
+   "pill": "CONTEXT",
+   "item": "ITP hold point HP-15 Mechanical run test",
+   "detail": "open",
+   "source": "itp_C-2401_rev3.pdf p. 1 (ITP-2401)",
+   "node": "hold_point:C2401/HP15"
+  }
+ ],
+ "data": {
+  "tree": {
+   "node": "part:IMP240102",
+   "badges": [],
+   "children": [
+    {
+     "node": "heat:4711",
+     "badges": [
+      "Blocked by Example Forge AG on 8 Sep 2026: impact energy below the order requirement in a retest of retained samples"
+     ],
+     "children": [
+      {
+       "node": "certificate:MC1187",
+       "badges": [],
+       "children": [
+        {
+         "node": "supplier:EXAMPLEFORGE",
+         "badges": [],
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "node": "ht_batch:HT0387",
+     "badges": [],
+     "children": []
+    },
+    {
+     "node": "ndt_report:UT3355",
+     "badges": [],
+     "children": [
+      {
+       "node": "ndt_inspector:NI14",
+       "badges": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "node": "dim_report:DR201",
+     "badges": [
+      "Measured with MS-0815 on 8 Apr 2026, after its last passed calibration (12 Mar 2026); MS-0815 failed calibration on 10 Sep 2026"
+     ],
+     "children": [
+      {
+       "node": "instrument:MS0815",
+       "badges": [
+        "Failed calibration on 10 Sep 2026, last passed calibration 12 Mar 2026"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "command": "$ python graph_query.py evidence part:IMP-24-0102",
+ "question": "The customer wants every record for impeller stage 1 of C-2401.",
+ "answer": "Impeller stage 1 of C-2401 (serial IMP-24-0102) has eight records behind it: certificate MC-1187 for heat H-4711 from Example Forge AG, heat treatment HT-0387, UT report UT-3355 by NI-14 and dimensional report DR-201 with caliper MS-0815. Three of them carry a warning that belongs in the package: heat H-4711 is blocked by the supplier (supplier letter EF-QA-2026-031), DR-201 was measured after the last passed calibration of MS-0815, and MS-0815 failed calibration on 10 Sep 2026 (calibration register row 8).",
+ "name": "evidence",
+ "seq": 4,
+ "tab": "Records for a part"
+}

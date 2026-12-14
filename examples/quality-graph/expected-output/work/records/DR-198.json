@@ -1,0 +1,33 @@
+{
+ "document": {
+  "id": "DR-198",
+  "type": "dimensional_report",
+  "file": "dimensional-reports_24-117.pdf",
+  "file_id": "F13",
+  "pages": "1",
+  "title": "Dimensional inspection report DR-198",
+  "date": "2026-02-20",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "dim_report",
+   "id": "DR-198",
+   "page": 1,
+   "attrs": {
+    "date": "2026-02-20",
+    "result": "within tolerance"
+   },
+   "refs": [
+    {
+     "type": "part",
+     "id": "IMP-23-0411"
+    },
+    {
+     "type": "instrument",
+     "id": "MS-0815"
+    }
+   ]
+  }
+ ]
+}

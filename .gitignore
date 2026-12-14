@@ -5,3 +5,4 @@ cert_work/
 .venv
 __pycache__/
 .DS_Store
+qg_work/

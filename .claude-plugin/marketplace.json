@@ -9,7 +9,7 @@
     {
       "name": "mech-eng-skills",
       "source": "./",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Claude skills for the paperwork of building machines: quality, inspection and documentation.",
       "category": "engineering",
       "keywords": ["mechanical-engineering", "quality", "inspection"]

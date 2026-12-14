@@ -1,0 +1,48 @@
+{
+ "document": {
+  "id": "PT-2251",
+  "type": "ndt_report",
+  "file": "ndt-reports_24-117.pdf",
+  "file_id": "F12",
+  "pages": "3",
+  "title": "NDT report PT PT-2251",
+  "date": "2026-05-14",
+  "order": "24-117"
+ },
+ "entities": [
+  {
+   "type": "ndt_report",
+   "id": "PT-2251",
+   "page": 3,
+   "attrs": {
+    "date": "2026-05-14",
+    "method": "PT",
+    "result": "Accepted"
+   },
+   "refs": [
+    {
+     "type": "ndt_inspector",
+     "id": "NI-09"
+    },
+    {
+     "type": "weld",
+     "id": "WN-02",
+     "scope": "C-2401"
+    },
+    {
+     "type": "weld",
+     "id": "WN-04",
+     "scope": "C-2401"
+    },
+    {
+     "type": "part",
+     "id": "CS-24-004"
+    },
+    {
+     "type": "part",
+     "id": "DI-24-021"
+    }
+   ]
+  }
+ ]
+}
